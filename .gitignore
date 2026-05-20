@@ -1,0 +1,6 @@
+*.log
+*.ex4
+*.ex5
+tmp/
+build/
+dist/

@@ -1,0 +1,13 @@
+EMA_Fast_Period=20
+EMA_Slow_Period=50
+ATR_Period=14
+Breakout_Bars=15
+ATR_Min_Filter=0.00120
+SL_ATR_Mult=1.8
+TP_ATR_Mult=2.4
+Use_Risk_Percent=true
+Risk_Per_Trade_Pct=0.75
+Fixed_Lot=0.10
+Use_Daily_Loss_Limit=true
+Max_Daily_Loss_Pct=2.5
+MagicNumber=20260304
